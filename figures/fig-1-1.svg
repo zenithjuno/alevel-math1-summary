@@ -1,39 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400.0pt" height="330.0pt" viewBox="0 0 400.0 330.0">
-<circle cx="83.00" cy="62.00" r="30.00" fill="#D9D9D9" stroke="none"/>
-<circle cx="117.00" cy="62.00" r="30.00" fill="#D9D9D9" stroke="none"/>
-<rect x="25.00" y="14.00" width="150.00" height="96.00" fill="none" stroke="#000000" stroke-width="1.0"/>
-<text x="30.00" y="104.00" font-family="Cambria Math" font-size="12pt" font-style="italic">U</text>
-<circle cx="83.00" cy="62.00" r="30.00" fill="none" stroke="#000000" stroke-width="1.2"/>
-<circle cx="117.00" cy="62.00" r="30.00" fill="none" stroke="#000000" stroke-width="1.2"/>
-<text x="50.79" y="39.79" font-family="Cambria Math" font-size="12pt" font-style="italic">A</text>
-<text x="140.21" y="39.79" font-family="Cambria Math" font-size="12pt" font-style="italic">B</text>
-<text x="82.80" y="136.00" font-family="TH Sarabun New" font-size="16pt">ยูเนียน</text>
-<text x="89.92" y="156.00" font-family="Cambria Math" font-size="12pt">A∪B</text>
-<path d="M 300.00 37.28 A 30.00 30.00 0 0 1 300.00 86.72 A 30.00 30.00 0 0 1 300.00 37.28 Z" fill="#D9D9D9" fill-rule="evenodd" stroke="none"/>
-<rect x="225.00" y="14.00" width="150.00" height="96.00" fill="none" stroke="#000000" stroke-width="1.0"/>
-<text x="230.00" y="104.00" font-family="Cambria Math" font-size="12pt" font-style="italic">U</text>
-<circle cx="283.00" cy="62.00" r="30.00" fill="none" stroke="#000000" stroke-width="1.2"/>
-<circle cx="317.00" cy="62.00" r="30.00" fill="none" stroke="#000000" stroke-width="1.2"/>
-<text x="250.79" y="39.79" font-family="Cambria Math" font-size="12pt" font-style="italic">A</text>
-<text x="340.21" y="39.79" font-family="Cambria Math" font-size="12pt" font-style="italic">B</text>
-<text x="262.16" y="136.00" font-family="TH Sarabun New" font-size="16pt">อินเตอร์เซกชัน</text>
-<text x="289.92" y="156.00" font-family="Cambria Math" font-size="12pt">A∩B</text>
-<path d="M 100.00 202.28 A 30.00 30.00 0 1 0 100.00 251.72 A 30.00 30.00 0 0 1 100.00 202.28 Z" fill="#D9D9D9" fill-rule="evenodd" stroke="none"/>
-<rect x="25.00" y="179.00" width="150.00" height="96.00" fill="none" stroke="#000000" stroke-width="1.0"/>
-<text x="30.00" y="269.00" font-family="Cambria Math" font-size="12pt" font-style="italic">U</text>
-<circle cx="83.00" cy="227.00" r="30.00" fill="none" stroke="#000000" stroke-width="1.2"/>
-<circle cx="117.00" cy="227.00" r="30.00" fill="none" stroke="#000000" stroke-width="1.2"/>
-<text x="50.79" y="204.79" font-family="Cambria Math" font-size="12pt" font-style="italic">A</text>
-<text x="140.21" y="204.79" font-family="Cambria Math" font-size="12pt" font-style="italic">B</text>
-<text x="82.80" y="301.00" font-family="TH Sarabun New" font-size="16pt">ผลต่าง</text>
-<text x="89.92" y="321.00" font-family="Cambria Math" font-size="12pt">A−B</text>
-<path d="M 225.00 179.00 H 375.00 V 275.00 H 225.00 Z M 253.00 227.00 A 30.00 30.00 0 1 0 313.00 227.00 A 30.00 30.00 0 1 0 253.00 227.00 Z" fill="#D9D9D9" fill-rule="evenodd" stroke="none"/>
-<rect x="225.00" y="179.00" width="150.00" height="96.00" fill="none" stroke="#000000" stroke-width="1.0"/>
-<text x="230.00" y="269.00" font-family="Cambria Math" font-size="12pt" font-style="italic">U</text>
-<circle cx="283.00" cy="227.00" r="30.00" fill="none" stroke="#000000" stroke-width="1.2"/>
-<circle cx="317.00" cy="227.00" r="30.00" fill="none" stroke="#000000" stroke-width="1.2"/>
-<text x="250.79" y="204.79" font-family="Cambria Math" font-size="12pt" font-style="italic">A</text>
-<text x="340.21" y="204.79" font-family="Cambria Math" font-size="12pt" font-style="italic">B</text>
-<text x="253.28" y="301.00" font-family="TH Sarabun New" font-size="16pt">คอมพลีเมนต์ของ A</text>
-<text x="293.28" y="321.00" font-family="Cambria Math" font-size="12pt">A′</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 356" width="640" height="356">
+  <defs>
+    <clipPath id="clipA1"><circle cx="122" cy="108" r="42"/></clipPath>
+    <clipPath id="clipA2"><circle cx="442" cy="108" r="42"/></clipPath>
+    <mask id="maskAminusB">
+      <rect x="0" y="0" width="640" height="356" fill="white"/>
+      <circle cx="174" cy="268" r="42" fill="black"/>
+    </mask>
+    <mask id="maskNotA">
+      <rect x="352" y="214" width="244" height="108" rx="8" fill="white"/>
+      <circle cx="442" cy="268" r="42" fill="black"/>
+    </mask>
+  </defs>
+  <style>
+    .hdr { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 16px; font-weight: 700; fill: #0C447C; }
+    .sub { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 14px; fill: #475569; }
+    .math { font-family: "Cambria Math", "STIX Two Math", serif; font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .setlbl { font-family: "Cambria Math", "STIX Two Math", serif; font-size: 15px; font-weight: 700; fill: #1E293B; }
+    .card { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.4; rx: 12; }
+    .ubox { fill: #F8FAFC; stroke: #94A3B8; stroke-width: 1.2; rx: 8; }
+    .ring { fill: none; stroke: #1E293B; stroke-width: 1.8; }
+  </style>
+
+  <!-- Card 1: A U B -->
+  <rect x="14" y="12" width="296" height="160" class="card"/>
+  <rect x="32" y="54" width="260" height="104" class="ubox"/>
+  <circle cx="122" cy="108" r="42" fill="#93C5FD" fill-opacity="0.85"/>
+  <circle cx="174" cy="108" r="42" fill="#93C5FD" fill-opacity="0.85"/>
+  <circle cx="122" cy="108" r="42" class="ring"/>
+  <circle cx="174" cy="108" r="42" class="ring"/>
+  <text x="100" y="113" text-anchor="middle" class="setlbl">A</text>
+  <text x="196" y="113" text-anchor="middle" class="setlbl">B</text>
+  <text x="282" y="72" text-anchor="end" class="setlbl">U</text>
+  <text x="32" y="39" class="math" fill="#1D4ED8">A ∪ B</text>
+  <text x="92" y="39" class="sub">ยูเนียน — เอาหมดทั้งสองวง</text>
+
+  <!-- Card 2: A ∩ B -->
+  <rect x="330" y="12" width="296" height="160" class="card"/>
+  <rect x="348" y="54" width="260" height="104" class="ubox"/>
+  <circle cx="494" cy="108" r="42" fill="#34D399" fill-opacity="0.9" clip-path="url(#clipA2)"/>
+  <circle cx="442" cy="108" r="42" class="ring"/>
+  <circle cx="494" cy="108" r="42" class="ring"/>
+  <text x="420" y="113" text-anchor="middle" class="setlbl">A</text>
+  <text x="516" y="113" text-anchor="middle" class="setlbl">B</text>
+  <text x="598" y="72" text-anchor="end" class="setlbl">U</text>
+  <text x="348" y="39" class="math" fill="#047857">A ∩ B</text>
+  <text x="408" y="39" class="sub">อินเตอร์เซกชัน — เฉพาะส่วนทับ</text>
+
+  <!-- Card 3: A - B -->
+  <rect x="14" y="184" width="296" height="160" class="card"/>
+  <rect x="32" y="214" width="260" height="108" class="ubox"/>
+  <circle cx="122" cy="268" r="42" fill="#FCD34D" fill-opacity="0.9" mask="url(#maskAminusB)"/>
+  <circle cx="122" cy="268" r="42" class="ring"/>
+  <circle cx="174" cy="268" r="42" class="ring"/>
+  <text x="100" y="273" text-anchor="middle" class="setlbl">A</text>
+  <text x="196" y="273" text-anchor="middle" class="setlbl">B</text>
+  <text x="282" y="232" text-anchor="end" class="setlbl">U</text>
+  <text x="32" y="205" class="math" fill="#B45309">A − B</text>
+  <text x="92" y="205" class="sub">ผลต่าง — อยู่ A แต่ไม่เอา B</text>
+
+  <!-- Card 4: A' -->
+  <rect x="330" y="184" width="296" height="160" class="card"/>
+  <rect x="352" y="214" width="244" height="108" rx="8" fill="#FCA5A5" fill-opacity="0.72" mask="url(#maskNotA)"/>
+  <rect x="352" y="214" width="244" height="108" rx="8" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+  <circle cx="442" cy="268" r="42" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <circle cx="494" cy="268" r="42" class="ring"/>
+  <text x="424" y="273" text-anchor="middle" class="setlbl">A</text>
+  <text x="516" y="273" text-anchor="middle" class="setlbl">B</text>
+  <text x="586" y="232" text-anchor="end" class="setlbl">U</text>
+  <text x="348" y="205" class="math" fill="#B91C1C">A′</text>
+  <text x="380" y="205" class="sub">คอมพลีเมนต์ — อยู่นอกวง A ทั้งหมด</text>
 </svg>

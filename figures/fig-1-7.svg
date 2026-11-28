@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="640" height="270">
+  <style>
+    .hdr { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 17px; font-weight: 700; fill: #0C447C; }
+    .lbl { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 15px; fill: #1F2937; }
+    .lbl-b { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 15px; font-weight: 700; fill: #92400E; }
+    .lbl-g { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 15px; font-weight: 700; fill: #065F46; }
+    .math { font-family: "Cambria Math", "STIX Two Math", serif; font-size: 21px; font-weight: 700; fill: #111827; }
+    .math-sm { font-family: "Cambria Math", "STIX Two Math", serif; font-size: 17px; font-weight: 700; fill: #111827; }
+    .box-amber { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; rx: 10; }
+    .box-teal { fill: #D1FAE5; stroke: #059669; stroke-width: 1.8; rx: 10; }
+    .box-ex { fill: #F8FAFC; stroke: #94A3B8; stroke-width: 1.4; stroke-dasharray: 5,4; rx: 10; }
+    .pill { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.3; rx: 8; }
+    .arrow-a { stroke: #D97706; stroke-width: 2.2; fill: none; }
+    .arrow-t { stroke: #059669; stroke-width: 2.2; fill: none; }
+  </style>
+
+  <!-- Title -->
+  <text x="320" y="26" text-anchor="middle" class="hdr">สะพานสูตรลัดเพาเวอร์เซต: “ตัดขา ตัด P”  ·  “ตัดปีก เติมขา”</text>
+
+  <!-- Rule 1: ตัดขา ตัด P -->
+  <rect x="18" y="42" width="294" height="106" class="box-amber"/>
+  <text x="165" y="65" text-anchor="middle" class="lbl-b">1) ตัดขา ตัด P  (ปลด P ออก 1 ชั้น)</text>
+  <rect x="34" y="78" width="102" height="42" class="pill"/>
+  <text x="85" y="105" text-anchor="middle" class="math">X ∈ P(A)</text>
+  <line x1="142" y1="99" x2="184" y2="99" class="arrow-a"/>
+  <polygon points="188,99 179,94 179,104" fill="#D97706"/>
+  <polygon points="138,99 147,94 147,104" fill="#D97706"/>
+  <rect x="192" y="78" width="104" height="42" class="pill"/>
+  <text x="244" y="105" text-anchor="middle" class="math">X ⊆ A</text>
+  <text x="165" y="138" text-anchor="middle" class="lbl">ลบขีดกลาง ∈ → ⊆  และตัด P ออก</text>
+
+  <!-- Rule 2: ตัดปีก เติมขา -->
+  <rect x="328" y="42" width="294" height="106" class="box-teal"/>
+  <text x="475" y="65" text-anchor="middle" class="lbl-g">2) ตัดปีก เติมขา  (ปลด { } ออก 1 ชั้น)</text>
+  <rect x="344" y="78" width="102" height="42" class="pill"/>
+  <text x="395" y="105" text-anchor="middle" class="math">{x} ⊆ A</text>
+  <line x1="452" y1="99" x2="494" y2="99" class="arrow-t"/>
+  <polygon points="498,99 489,94 489,104" fill="#059669"/>
+  <polygon points="448,99 457,94 457,104" fill="#059669"/>
+  <rect x="502" y="78" width="104" height="42" class="pill"/>
+  <text x="554" y="105" text-anchor="middle" class="math">x ∈ A</text>
+  <text x="475" y="138" text-anchor="middle" class="lbl">ตัดปีกกา { }  และเติมขีดกลาง ⊆ → ∈</text>
+
+  <!-- Live Example Strip -->
+  <rect x="18" y="164" width="604" height="90" class="box-ex"/>
+  <text x="36" y="188" class="hdr">ตัวอย่างใช้จริง (A-Level 68): เช็คว่า {∅} ∈ P(P(A)) จริงหรือไม่?</text>
+
+  <rect x="36" y="200" width="144" height="38" class="pill"/>
+  <text x="108" y="225" text-anchor="middle" class="math-sm">{∅} ∈ P(P(A))</text>
+
+  <line x1="186" y1="219" x2="232" y2="219" class="arrow-a"/>
+  <polygon points="236,219 227,214 227,224" fill="#D97706"/>
+  <text x="210" y="211" text-anchor="middle" class="lbl-b" style="font-size:12px">ตัดขา ตัด P</text>
+
+  <rect x="240" y="200" width="126" height="38" class="pill"/>
+  <text x="303" y="225" text-anchor="middle" class="math-sm">{∅} ⊆ P(A)</text>
+
+  <line x1="372" y1="219" x2="420" y2="219" class="arrow-t"/>
+  <polygon points="424,219 415,214 415,224" fill="#059669"/>
+  <text x="396" y="211" text-anchor="middle" class="lbl-g" style="font-size:12px">ตัดปีก เติมขา</text>
+
+  <rect x="428" y="200" width="108" height="38" class="pill"/>
+  <text x="482" y="225" text-anchor="middle" class="math-sm">∅ ∈ P(A)</text>
+
+  <text x="548" y="225" class="lbl-g" style="font-size:16px">✓ จริง!</text>
+</svg>

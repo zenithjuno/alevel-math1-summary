@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 236" width="640" height="236">
+  <style>
+    .hdr { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 16px; font-weight: 700; fill: #0C447C; }
+    .ct { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 15px; font-weight: 700; fill: #0F172A; }
+    .sub { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 13.5px; fill: #334155; }
+    .math { font-family: "Cambria Math", serif; font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+    .card { rx: 12; stroke-width: 1.8; }
+    .pill { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.1; rx: 8; }
+  </style>
+
+  <text x="320" y="22" text-anchor="middle" class="hdr">เช็คดิสคริมิแนนต์ b² − 4ac ก่อนแยกตัวประกอบ (ax² + bx + c = 0)</text>
+
+  <!-- Case 1: Perfect square -->
+  <rect x="12" y="36" width="198" height="186" class="card" fill="#ECFDF5" stroke="#059669"/>
+  <text x="111" y="60" text-anchor="middle" class="ct" fill="#065F46">1) ถอดรากลงตัว</text>
+  <text x="111" y="80" text-anchor="middle" class="sub">(เป็นกำลังสองสมบูรณ์)</text>
+  <rect x="26" y="92" width="170" height="32" class="pill"/>
+  <text x="111" y="113" text-anchor="middle" class="math" fill="#047857">แยกตัวประกอบง่าย</text>
+  <text x="111" y="146" text-anchor="middle" class="sub">แยกเป็น 2 วงเล็บได้เลย</text>
+  <text x="111" y="168" text-anchor="middle" class="math">x² − 5x + 6 = 0</text>
+  <text x="111" y="188" text-anchor="middle" class="sub">b² − 4ac = 25 − 24 = 1</text>
+  <text x="111" y="208" text-anchor="middle" class="sub" style="font-weight:700;fill:#065F46">→ (x − 2)(x − 3) = 0</text>
+
+  <!-- Case 2: Positive non-square -->
+  <rect x="221" y="36" width="198" height="186" class="card" fill="#FFFBEB" stroke="#D97706"/>
+  <text x="320" y="60" text-anchor="middle" class="ct" fill="#92400E">2) บวก แต่ถอดไม่ลงตัว</text>
+  <text x="320" y="80" text-anchor="middle" class="sub">(ไม่เป็นกำลังสองสมบูรณ์)</text>
+  <rect x="235" y="92" width="170" height="32" class="pill"/>
+  <text x="320" y="113" text-anchor="middle" class="math" fill="#B45309">ไม่ต้องเดา · ใช้สูตรเลย</text>
+  <text x="320" y="146" text-anchor="middle" class="sub">แยกด้วยจำนวนเต็มได้ยาก</text>
+  <text x="320" y="168" text-anchor="middle" class="math">x² − 4x + 1 = 0</text>
+  <text x="320" y="188" text-anchor="middle" class="sub">b² − 4ac = 16 − 4 = 12</text>
+  <text x="320" y="208" text-anchor="middle" class="sub" style="font-weight:700;fill:#92400E">→ x = 2 ± √3</text>
+
+  <!-- Case 3: Negative -->
+  <rect x="430" y="36" width="198" height="186" class="card" fill="#FEF2F2" stroke="#DC2626"/>
+  <text x="529" y="60" text-anchor="middle" class="ct" fill="#991B1B">3) ติดลบ (b² − 4ac &lt; 0)</text>
+  <text x="529" y="80" text-anchor="middle" class="sub">(ในรากติดลบ)</text>
+  <rect x="444" y="92" width="170" height="32" class="pill"/>
+  <text x="529" y="113" text-anchor="middle" class="math" fill="#B91C1C">ไม่มีคำตอบจริง (∅)</text>
+  <text x="529" y="146" text-anchor="middle" class="sub">แยกในจำนวนจริงไม่ได้</text>
+  <text x="529" y="168" text-anchor="middle" class="math">x² − 2x + 5 = 0</text>
+  <text x="529" y="188" text-anchor="middle" class="sub">b² − 4ac = 4 − 20 = −16</text>
+  <text x="529" y="208" text-anchor="middle" class="sub" style="font-weight:700;fill:#991B1B">→ หยุดหาคำตอบจริง</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330">
+  <style>
+    .hdr { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 16px; font-weight: 700; fill: #0C447C; }
+    .ct { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+    .sub { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 13.5px; fill: #334155; }
+    .math { font-family: "Cambria Math", "STIX Two Math", serif; font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+    .b-t { font-family: "Sarabun", sans-serif; font-size: 12.5px; font-weight: 700; fill: #166534; }
+    .b-f { font-family: "Sarabun", sans-serif; font-size: 12.5px; font-weight: 700; fill: #991B1B; }
+    .card { fill: #FFFFFF; stroke-width: 1.8; rx: 12; }
+    .pill { fill: #F8FAFC; stroke: #CBD5E1; stroke-width: 1.1; rx: 7; }
+  </style>
+
+  <text x="320" y="24" text-anchor="middle" class="hdr">จำ “จุดตาย” ของแต่ละตัวเชื่อม → ได้สูตรลดรูปทันทีไม่ต้องท่องแยก</text>
+
+  <!-- Card 1: AND (∧) -->
+  <rect x="14" y="38" width="298" height="132" class="card" stroke="#2563EB"/>
+  <rect x="26" y="48" width="40" height="24" rx="6" fill="#DBEAFE"/>
+  <text x="46" y="65" text-anchor="middle" class="math" fill="#1D4ED8">∧</text>
+  <text x="76" y="65" class="ct" fill="#1E40AF">และ — มี F ตัวเดียวจบ (ได้ F)</text>
+  <text x="26" y="88" class="sub">จริงกรณีเดียวคือ T ∧ T · เจอ F ชนะทันที</text>
+  <rect x="26" y="98" width="132" height="30" class="pill"/>
+  <text x="92" y="118" text-anchor="middle" class="math">p ∧ F ≡ F</text>
+  <rect x="168" y="98" width="132" height="30" class="pill"/>
+  <text x="234" y="118" text-anchor="middle" class="math">p ∧ T ≡ p</text>
+  <text x="92" y="150" text-anchor="middle" class="b-f">เจอ F ปุ๊บ ตอบ F เลย</text>
+  <text x="234" y="150" text-anchor="middle" class="b-t">เจอ T ยังต้องดู p</text>
+
+  <!-- Card 2: OR (∨) -->
+  <rect x="328" y="38" width="298" height="132" class="card" stroke="#059669"/>
+  <rect x="340" y="48" width="40" height="24" rx="6" fill="#D1FAE5"/>
+  <text x="360" y="65" text-anchor="middle" class="math" fill="#047857">∨</text>
+  <text x="390" y="65" class="ct" fill="#065F46">หรือ — มี T ตัวเดียวจบ (ได้ T)</text>
+  <text x="340" y="88" class="sub">เท็จกรณีเดียวคือ F ∨ F · เจอ T ชนะทันที</text>
+  <rect x="340" y="98" width="132" height="30" class="pill"/>
+  <text x="406" y="118" text-anchor="middle" class="math">p ∨ T ≡ T</text>
+  <rect x="482" y="98" width="132" height="30" class="pill"/>
+  <text x="548" y="118" text-anchor="middle" class="math">p ∨ F ≡ p</text>
+  <text x="406" y="150" text-anchor="middle" class="b-t">เจอ T ปุ๊บ ตอบ T เลย</text>
+  <text x="548" y="150" text-anchor="middle" class="b-f">เจอ F ยังต้องดู p</text>
+
+  <!-- Card 3: IMPLIES (⇒) -->
+  <rect x="14" y="184" width="298" height="134" class="card" stroke="#D97706"/>
+  <rect x="26" y="194" width="40" height="24" rx="6" fill="#FEF3C7"/>
+  <text x="46" y="211" text-anchor="middle" class="math" fill="#B45309">⇒</text>
+  <text x="76" y="211" class="ct" fill="#92400E">ถ้า…แล้ว… — เท็จแค่ T ⇒ F</text>
+  <text x="26" y="233" class="sub">หน้า F หรือ หลัง T รอดทันที (ได้ T)</text>
+  <rect x="26" y="242" width="132" height="28" class="pill"/>
+  <text x="92" y="261" text-anchor="middle" class="math">F ⇒ p ≡ T</text>
+  <rect x="168" y="242" width="132" height="28" class="pill"/>
+  <text x="234" y="261" text-anchor="middle" class="math">p ⇒ T ≡ T</text>
+  <rect x="26" y="278" width="132" height="28" class="pill"/>
+  <text x="92" y="297" text-anchor="middle" class="math">T ⇒ p ≡ p</text>
+  <rect x="168" y="278" width="132" height="28" class="pill"/>
+  <text x="234" y="297" text-anchor="middle" class="math">p ⇒ F ≡ ~p</text>
+
+  <!-- Card 4: IFF (⇔) -->
+  <rect x="328" y="184" width="298" height="134" class="card" stroke="#7C3AED"/>
+  <rect x="340" y="194" width="40" height="24" rx="6" fill="#EDE9FE"/>
+  <text x="360" y="211" text-anchor="middle" class="math" fill="#6D28D9">⇔</text>
+  <text x="390" y="211" class="ct" fill="#5B21B6">ก็ต่อเมื่อ — เหมือนได้ T ต่างได้ F</text>
+  <text x="340" y="233" class="sub">เชื่อม T ได้ตัวเดิม · เชื่อม F กลับค่าเป็นนิเสธ</text>
+  <rect x="340" y="246" width="132" height="32" class="pill"/>
+  <text x="406" y="267" text-anchor="middle" class="math">p ⇔ T ≡ p</text>
+  <rect x="482" y="246" width="132" height="32" class="pill"/>
+  <text x="548" y="267" text-anchor="middle" class="math">p ⇔ F ≡ ~p</text>
+  <text x="406" y="300" text-anchor="middle" class="b-t">คงค่าเดิม</text>
+  <text x="548" y="300" text-anchor="middle" class="b-f">กลับค่าเป็นนิเสธ</text>
+</svg>

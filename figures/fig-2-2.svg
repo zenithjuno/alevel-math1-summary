@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262" width="640" height="262">
+  <style>
+    .hdr { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 16px; font-weight: 700; fill: #0C447C; }
+    .ct { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 15px; font-weight: 700; fill: #0F172A; }
+    .sub { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 13.5px; fill: #334155; }
+    .ok { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 15px; font-weight: 700; fill: #065F46; }
+    .bad { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 15px; font-weight: 700; fill: #991B1B; }
+    .box-top { fill: #EFF6FF; stroke: #2563EB; stroke-width: 1.8; rx: 10; }
+    .box-mid { fill: #FFFBEB; stroke: #D97706; stroke-width: 1.8; rx: 10; }
+    .box-ok { fill: #ECFDF5; stroke: #059669; stroke-width: 1.8; rx: 10; }
+    .box-bad { fill: #FEF2F2; stroke: #DC2626; stroke-width: 1.8; rx: 10; }
+    .arr { stroke: #475569; stroke-width: 2; fill: none; }
+  </style>
+
+  <text x="320" y="22" text-anchor="middle" class="hdr">ผังวิธีหลัก: ตรวจสัจนิรันดร์ &amp; การอ้างเหตุผล (ไม่ต้องท่องรูปแบบ)</text>
+
+  <!-- Step 1 -->
+  <rect x="86" y="36" width="468" height="48" class="box-top"/>
+  <text x="320" y="57" text-anchor="middle" class="ct" fill="#1E40AF">ขั้นที่ 1: บังคับให้ทั้งก้อนเป็นเท็จ (F)</text>
+  <text x="320" y="75" text-anchor="middle" class="sub">อ้างเหตุผล = บังคับเหตุทุกข้อเป็น T และผลสรุปเป็น F</text>
+
+  <line x1="320" y1="84" x2="320" y2="104" class="arr"/>
+  <polygon points="320,108 315,100 325,100" fill="#475569"/>
+
+  <!-- Step 2 -->
+  <rect x="86" y="108" width="468" height="46" class="box-mid"/>
+  <text x="320" y="128" text-anchor="middle" class="ct" fill="#92400E">ขั้นที่ 2: ไล่ย้อนค่าความจริงจากตัวเชื่อมที่บังคับได้แน่นอน</text>
+  <text x="320" y="146" text-anchor="middle" class="sub">∧ จริง → T, T  ·  ∨ เท็จ → F, F  ·  ⇒ เท็จ → หน้า T, หลัง F</text>
+
+  <!-- Split arrows -->
+  <path d="M220,154 L220,168 L166,168 L166,180" class="arr"/>
+  <polygon points="166,184 161,176 171,176" fill="#059669"/>
+  <path d="M420,154 L420,168 L474,168 L474,180" class="arr"/>
+  <polygon points="474,184 469,176 479,176" fill="#DC2626"/>
+
+  <!-- Outcome 1: Contradiction -->
+  <rect x="20" y="184" width="290" height="66" class="box-ok"/>
+  <text x="165" y="207" text-anchor="middle" class="ok">✓ เกิดข้อขัดแย้ง (ครบทุกกรณี)</text>
+  <text x="165" y="226" text-anchor="middle" class="sub">เช่น ตัวแปร p ต้องเป็นทั้ง T และ F พร้อมกัน</text>
+  <text x="165" y="242" text-anchor="middle" class="ok" style="font-size:13.5px">→ เป็นสัจนิรันดร์ / สมเหตุสมผล</text>
+
+  <!-- Outcome 2: Counterexample -->
+  <rect x="330" y="184" width="290" height="66" class="box-bad"/>
+  <text x="475" y="207" text-anchor="middle" class="bad">✗ ไม่ขัดแย้ง (เจอกรณีค้าน)</text>
+  <text x="475" y="226" text-anchor="middle" class="sub">หาชุดค่าความจริงที่ทำให้เป็น F ได้จริง</text>
+  <text x="475" y="242" text-anchor="middle" class="bad" style="font-size:13.5px">→ ไม่เป็นสัจนิรันดร์ / ไม่สมเหตุสมผล</text>
+</svg>

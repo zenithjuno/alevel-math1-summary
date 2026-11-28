@@ -1,26 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="452.0pt" height="146.0pt" viewBox="0 0 452.0 146.0">
-<rect x="120.00" y="12.00" width="116.00" height="26.00" fill="#CFE3F3" stroke="none" stroke-width="0"/>
-<text x="174.00" y="31.00" font-family="Cambria Math" font-size="14pt">+</text>
-<text x="280.00" y="31.00" font-family="Cambria Math" font-size="14pt">−</text>
-<rect x="332.00" y="12.00" width="110.00" height="26.00" fill="#CFE3F3" stroke="none" stroke-width="0"/>
-<text x="383.00" y="31.00" font-family="Cambria Math" font-size="14pt">+</text>
-<line x1="118.00" y1="10.00" x2="444.00" y2="10.00" stroke="#7F7F7F" stroke-width="0.5"/>
-<line x1="118.00" y1="40.00" x2="444.00" y2="40.00" stroke="#7F7F7F" stroke-width="0.5"/>
-<text x="6.00" y="30.00" font-family="Cambria Math" font-size="12pt">(x−2)(x−3)</text>
-<line x1="115.20" y1="112.00" x2="436.80" y2="112.00" stroke="#000000" stroke-width="1.296"/>
-<polygon points="108.00,112.00 118.80,106.24 118.80,117.76" fill="#000000" stroke="none" stroke-width="0"/>
-<polygon points="444.00,112.00 433.20,106.24 433.20,117.76" fill="#000000" stroke="none" stroke-width="0"/>
-<line x1="238.00" y1="10.00" x2="238.00" y2="100.00" stroke="#000000" stroke-width="0.7" stroke-dasharray="3,2"/>
-<line x1="330.00" y1="10.00" x2="330.00" y2="100.00" stroke="#000000" stroke-width="0.7" stroke-dasharray="3,2"/>
-<line x1="238.00" y1="104.08" x2="238.00" y2="119.92" stroke="#000000" stroke-width="1.296"/>
-<text x="234.64" y="136.00" font-family="Cambria" font-size="12pt">2</text>
-<line x1="330.00" y1="104.08" x2="330.00" y2="119.92" stroke="#000000" stroke-width="1.296"/>
-<text x="326.64" y="136.00" font-family="Cambria" font-size="12pt">3</text>
-<line x1="120.96" y1="76.00" x2="238.00" y2="76.00" stroke="#000000" stroke-width="2.16"/>
-<polygon points="108.00,76.00 120.96,69.52 120.96,82.48" fill="#000000" stroke="none" stroke-width="0"/>
-<circle cx="238.00" cy="76.00" r="6.48" fill="#FFFFFF" stroke="#000000" stroke-width="1.728"/>
-<line x1="330.00" y1="76.00" x2="431.04" y2="76.00" stroke="#000000" stroke-width="2.16"/>
-<circle cx="330.00" cy="76.00" r="6.48" fill="#FFFFFF" stroke="#000000" stroke-width="1.728"/>
-<polygon points="444.00,76.00 431.04,69.52 431.04,82.48" fill="#000000" stroke="none" stroke-width="0"/>
-<text x="6.00" y="81.00" font-family="TH Sarabun New" font-size="14pt">คำตอบ</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" width="640" height="220">
+  <style>
+    .hdr { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 16px; font-weight: 700; fill: #0C447C; }
+    .ct { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 14.5px; font-weight: 700; fill: #0F172A; }
+    .sub { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 13.5px; fill: #334155; }
+    .math { font-family: "Cambria Math", serif; font-size: 16px; font-weight: 700; fill: #0F172A; }
+    .sp { font-family: "Cambria Math", serif; font-size: 20px; font-weight: 700; fill: #059669; }
+    .sm { font-family: "Cambria Math", serif; font-size: 20px; font-weight: 700; fill: #DC2626; }
+    .warn { font-family: "Sarabun", sans-serif; font-size: 13.5px; font-weight: 700; fill: #991B1B; }
+    .card { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.4; rx: 12; }
+    .axis { stroke: #334155; stroke-width: 1.8; }
+  </style>
+
+  <text x="320" y="22" text-anchor="middle" class="hdr">เส้นจำนวนอสมการพหุนามและเศษส่วน: ขวาสุดเป็น + แล้วสลับ + − +</text>
+
+  <!-- Example card -->
+  <rect x="14" y="34" width="612" height="174" class="card"/>
+  <text x="320" y="60" text-anchor="middle" class="math">ตัวอย่าง: (x − 2) / (x + 3) ≤ 0   (ค่าวิกฤต: x = −3 จากตัวส่วน,  x = 2 จากตัวเศษ)</text>
+
+  <!-- Axis -->
+  <line x1="48" y1="118" x2="592" y2="118" class="axis"/>
+  <polygon points="598,118 588,113 588,123" fill="#334155"/>
+  <polygon points="42,118 52,113 52,123" fill="#334155"/>
+
+  <!-- Highlighted negative interval (-3, 2] -->
+  <line x1="210" y1="118" x2="430" y2="118" stroke="#2563EB" stroke-width="5"/>
+
+  <!-- Signs -->
+  <text x="128" y="96" text-anchor="middle" class="sp">+</text>
+  <text x="320" y="96" text-anchor="middle" class="sm">−</text>
+  <text x="512" y="96" text-anchor="middle" class="sp">+</text>
+
+  <!-- Open dot at -3 (denominator!), closed dot at 2 (numerator) -->
+  <circle cx="210" cy="118" r="6.5" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.6"/>
+  <circle cx="430" cy="118" r="6.5" fill="#2563EB"/>
+
+  <text x="210" y="146" text-anchor="middle" class="math" fill="#DC2626">−3</text>
+  <text x="210" y="166" text-anchor="middle" class="warn">จุดโปร่งเสมอ! (ตัวส่วนห้ามเป็น 0)</text>
+
+  <text x="430" y="146" text-anchor="middle" class="math" fill="#1D4ED8">2</text>
+  <text x="430" y="166" text-anchor="middle" class="sub" fill="#1E40AF">จุดทึบ (มีเครื่องหมาย ≤)</text>
+
+  <text x="320" y="194" text-anchor="middle" class="ct" fill="#1E3A8A">อสมการ ≤ 0 เลือกช่วงลบ → คำตอบคือ (−3, 2]</text>
 </svg>

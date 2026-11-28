@@ -1,20 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400.0pt" height="160.0pt" viewBox="0 0 400.0 160.0">
-<path d="M 25.00 12.00 H 175.00 V 108.00 H 25.00 Z M 100.00 35.28 A 30.00 30.00 0 1 0 100.00 84.72 A 30.00 30.00 0 1 0 100.00 35.28 Z" fill="#D9D9D9" fill-rule="evenodd" stroke="none"/>
-<rect x="25.00" y="12.00" width="150.00" height="96.00" fill="none" stroke="#000000" stroke-width="1.0"/>
-<text x="30.00" y="102.00" font-family="Cambria Math" font-size="12pt" font-style="italic">U</text>
-<circle cx="83.00" cy="60.00" r="30.00" fill="none" stroke="#000000" stroke-width="1.2"/>
-<circle cx="117.00" cy="60.00" r="30.00" fill="none" stroke="#000000" stroke-width="1.2"/>
-<text x="50.79" y="37.79" font-family="Cambria Math" font-size="12pt" font-style="italic">A</text>
-<text x="140.21" y="37.79" font-family="Cambria Math" font-size="12pt" font-style="italic">B</text>
-<text x="77.36" y="134.00" font-family="TH Sarabun New" font-size="16pt">นอก A∪B</text>
-<text x="79.84" y="154.00" font-family="Cambria Math" font-size="12pt">(A∪B)′</text>
-<path d="M 225.00 12.00 H 375.00 V 108.00 H 225.00 Z M 300.00 35.28 A 30.00 30.00 0 0 1 300.00 84.72 A 30.00 30.00 0 0 1 300.00 35.28 Z" fill="#D9D9D9" fill-rule="evenodd" stroke="none"/>
-<rect x="225.00" y="12.00" width="150.00" height="96.00" fill="none" stroke="#000000" stroke-width="1.0"/>
-<text x="230.00" y="102.00" font-family="Cambria Math" font-size="12pt" font-style="italic">U</text>
-<circle cx="283.00" cy="60.00" r="30.00" fill="none" stroke="#000000" stroke-width="1.2"/>
-<circle cx="317.00" cy="60.00" r="30.00" fill="none" stroke="#000000" stroke-width="1.2"/>
-<text x="250.79" y="37.79" font-family="Cambria Math" font-size="12pt" font-style="italic">A</text>
-<text x="340.21" y="37.79" font-family="Cambria Math" font-size="12pt" font-style="italic">B</text>
-<text x="277.36" y="134.00" font-family="TH Sarabun New" font-size="16pt">นอก A∩B</text>
-<text x="279.84" y="154.00" font-family="Cambria Math" font-size="12pt">(A∩B)′</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 232" width="640" height="232">
+  <defs>
+    <mask id="maskOutUnion">
+      <rect x="30" y="54" width="260" height="122" rx="8" fill="white"/>
+      <circle cx="132" cy="115" r="44" fill="black"/>
+      <circle cx="188" cy="115" r="44" fill="black"/>
+    </mask>
+    <clipPath id="clipA_dm"><circle cx="452" cy="115" r="44"/></clipPath>
+    <mask id="maskOutInter">
+      <rect x="350" y="54" width="260" height="122" rx="8" fill="white"/>
+      <circle cx="508" cy="115" r="44" fill="black" clip-path="url(#clipA_dm)"/>
+    </mask>
+  </defs>
+  <style>
+    .math { font-family: "Cambria Math", "STIX Two Math", serif; font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .sub { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 14px; fill: #334155; }
+    .setlbl { font-family: "Cambria Math", serif; font-size: 15px; font-weight: 700; fill: #0F172A; }
+    .card { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.4; rx: 12; }
+    .ring { fill: none; stroke: #1E293B; stroke-width: 1.8; }
+  </style>
+
+  <!-- Left Card: (A U B)' = A' ∩ B' -->
+  <rect x="14" y="10" width="296" height="212" class="card"/>
+  <text x="162" y="38" text-anchor="middle" class="math" fill="#B91C1C">(A ∪ B)′ = A′ ∩ B′</text>
+  <rect x="30" y="54" width="260" height="122" rx="8" fill="#FCA5A5" fill-opacity="0.72" mask="url(#maskOutUnion)"/>
+  <rect x="30" y="54" width="260" height="122" rx="8" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+  <circle cx="132" cy="115" r="44" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <circle cx="188" cy="115" r="44" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <circle cx="132" cy="115" r="44" class="ring"/>
+  <text x="110" y="120" text-anchor="middle" class="setlbl">A</text>
+  <text x="210" y="120" text-anchor="middle" class="setlbl">B</text>
+  <text x="280" y="72" text-anchor="end" class="setlbl">U</text>
+  <text x="162" y="202" text-anchor="middle" class="sub">อยู่นอกทั้งสองวง (ไม่อยู่ A และไม่อยู่ B)</text>
+
+  <!-- Right Card: (A ∩ B)' = A' U B' -->
+  <rect x="330" y="10" width="296" height="212" class="card"/>
+  <text x="478" y="38" text-anchor="middle" class="math" fill="#6D28D9">(A ∩ B)′ = A′ ∪ B′</text>
+  <rect x="350" y="54" width="260" height="122" rx="8" fill="#C4B5FD" fill-opacity="0.72" mask="url(#maskOutInter)"/>
+  <rect x="350" y="54" width="260" height="122" rx="8" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+  <circle cx="452" cy="115" r="44" class="ring"/>
+  <circle cx="508" cy="115" r="44" class="ring"/>
+  <text x="430" y="120" text-anchor="middle" class="setlbl">A</text>
+  <text x="530" y="120" text-anchor="middle" class="setlbl">B</text>
+  <text x="600" y="72" text-anchor="end" class="setlbl">U</text>
+  <text x="478" y="202" text-anchor="middle" class="sub">เอาทั้งหมด ยกเว้นส่วนทับตรงกลาง</text>
 </svg>

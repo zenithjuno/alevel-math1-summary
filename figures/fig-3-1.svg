@@ -1,24 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440.0pt" height="212.0pt" viewBox="0 0 440.0 212.0">
-<rect x="2.00" y="2.00" width="436.00" height="208.00" fill="none" stroke="#000000" stroke-width="1.0"/>
-<text x="9.00" y="20.00" font-family="Cambria Math" font-size="12pt">ℝ</text>
-<text x="22.72" y="20.00" font-family="TH Sarabun New" font-size="14pt">จำนวนจริง</text>
-<rect x="14.00" y="30.00" width="282.00" height="170.00" fill="#CFE3F3" stroke="#000000" stroke-width="1.0"/>
-<text x="21.00" y="48.00" font-family="Cambria Math" font-size="12pt">ℚ</text>
-<text x="34.72" y="48.00" font-family="TH Sarabun New" font-size="14pt">จำนวนตรรกยะ</text>
-<rect x="26.00" y="58.00" width="188.00" height="132.00" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
-<text x="33.00" y="76.00" font-family="Cambria Math" font-size="12pt">ℤ</text>
-<text x="46.72" y="76.00" font-family="TH Sarabun New" font-size="14pt">จำนวนเต็ม</text>
-<rect x="38.00" y="86.00" width="100.00" height="94.00" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
-<text x="45.00" y="104.00" font-family="Cambria Math" font-size="12pt">ℕ</text>
-<text x="58.72" y="104.00" font-family="TH Sarabun New" font-size="14pt">จำนวนนับ</text>
-<rect x="308.00" y="30.00" width="118.00" height="170.00" fill="#F3D9B5" stroke="#000000" stroke-width="1.0"/>
-<text x="315.00" y="48.00" font-family="Cambria Math" font-size="12pt">ℚ′</text>
-<text x="335.44" y="48.00" font-family="TH Sarabun New" font-size="14pt">จำนวนอตรรกยะ</text>
-<text x="62.00" y="142.00" font-family="Cambria Math" font-size="12pt">1, 2, 3</text>
-<text x="162.00" y="124.00" font-family="Cambria Math" font-size="12pt">0</text>
-<text x="158.00" y="154.00" font-family="Cambria Math" font-size="12pt">−3</text>
-<text x="238.00" y="118.00" font-family="Cambria Math" font-size="12pt">1⁄2</text>
-<text x="234.00" y="150.00" font-family="Cambria Math" font-size="12pt">0.25</text>
-<text x="352.00" y="110.00" font-family="Cambria Math" font-size="12pt">√2</text>
-<text x="356.00" y="146.00" font-family="Cambria Math" font-size="12pt" font-style="italic">π</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250">
+  <style>
+    .hdr { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 16px; font-weight: 700; fill: #0C447C; }
+    .ct { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 15px; font-weight: 700; fill: #0F172A; }
+    .sub { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 13.5px; fill: #334155; }
+    .math { font-family: "Cambria Math", serif; font-size: 16px; font-weight: 700; fill: #0F172A; }
+    .warn { font-family: "Sarabun", sans-serif; font-size: 13px; font-weight: 700; fill: #991B1B; }
+    .box { rx: 12; stroke-width: 1.8; }
+  </style>
+
+  <text x="320" y="22" text-anchor="middle" class="hdr">แผนผังระบบจำนวนจริง (ℝ = ℚ ∪ ℚ′)</text>
+
+  <!-- Outer Real numbers R -->
+  <rect x="14" y="34" width="612" height="204" class="box" fill="#F8FAFC" stroke="#0C447C"/>
+  <text x="30" y="56" class="ct" fill="#0C447C">จำนวนจริง ℝ (แทนตำแหน่งบนเส้นจำนวนได้ทุกตัว)</text>
+
+  <!-- Left: Rational Q -->
+  <rect x="28" y="68" width="388" height="156" class="box" fill="#EFF6FF" stroke="#2563EB"/>
+  <text x="42" y="90" class="ct" fill="#1E40AF">จำนวนตรรกยะ ℚ (เขียนเป็นเศษส่วนได้ · ทศนิยมจบหรือซ้ำ)</text>
+  <text x="42" y="108" class="sub">เช่น 1/2, −0.75, 0.333…</text>
+
+  <!-- Inside Q: Integers Z -->
+  <rect x="42" y="118" width="360" height="94" class="box" fill="#ECFDF5" stroke="#059669"/>
+  <text x="56" y="140" class="ct" fill="#065F46">จำนวนเต็ม ℤ (…, −2, −1, 0, 1, 2, …)</text>
+
+  <!-- Inside Z: Natural N -->
+  <rect x="56" y="152" width="214" height="48" class="box" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="70" y="173" class="ct" fill="#92400E">จำนวนนับ ℕ = {1, 2, 3, …}</text>
+  <text x="70" y="191" class="sub">(จำนวนเต็มบวก · ไม่รวม 0)</text>
+
+  <text x="286" y="176" class="sub" style="font-weight:700;fill:#065F46">0, −1, −2, …</text>
+  <text x="286" y="194" class="sub">และ √9 = 3</text>
+
+  <!-- Right: Irrational Q' -->
+  <rect x="430" y="68" width="182" height="156" class="box" fill="#FEF2F2" stroke="#DC2626"/>
+  <text x="521" y="92" text-anchor="middle" class="ct" fill="#991B1B">จำนวนอตรรกยะ ℚ′</text>
+  <text x="521" y="114" text-anchor="middle" class="sub">เขียนเป็นเศษส่วนไม่ได้</text>
+  <text x="521" y="132" text-anchor="middle" class="sub">ทศนิยมไม่จบและไม่ซ้ำ</text>
+  <rect x="450" y="146" width="142" height="32" rx="8" fill="#FFFFFF" stroke="#FCA5A5"/>
+  <text x="521" y="167" text-anchor="middle" class="math">√2, √3, π, e</text>
+  <text x="521" y="204" text-anchor="middle" class="warn">ระวัง: √9 = 3 ∉ ℚ′</text>
 </svg>

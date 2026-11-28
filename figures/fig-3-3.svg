@@ -1,49 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="452.0pt" height="236.0pt" viewBox="0 0 452.0 236.0">
-<line x1="117.20" y1="72.00" x2="436.80" y2="72.00" stroke="#000000" stroke-width="1.296"/>
-<polygon points="110.00,72.00 120.80,66.24 120.80,77.76" fill="#000000" stroke="none" stroke-width="0"/>
-<polygon points="444.00,72.00 433.20,66.24 433.20,77.76" fill="#000000" stroke="none" stroke-width="0"/>
-<line x1="190.00" y1="64.08" x2="190.00" y2="79.92" stroke="#000000" stroke-width="1.296"/>
-<text x="179.92" y="96.00" font-family="Cambria" font-size="12pt" font-style="italic">a−r</text>
-<line x1="277.00" y1="64.08" x2="277.00" y2="79.92" stroke="#000000" stroke-width="1.296"/>
-<text x="273.64" y="96.00" font-family="Cambria" font-size="12pt" font-style="italic">a</text>
-<line x1="364.00" y1="64.08" x2="364.00" y2="79.92" stroke="#000000" stroke-width="1.296"/>
-<text x="353.92" y="96.00" font-family="Cambria" font-size="12pt" font-style="italic">a+r</text>
-<line x1="195.00" y1="60.00" x2="272.00" y2="60.00" stroke="#000000" stroke-width="0.8"/>
-<polygon points="190.00,60.00 194.61,58.05 194.61,61.95" fill="#000000" stroke="none" stroke-width="0"/>
-<polygon points="277.00,60.00 272.39,61.95 272.39,58.05" fill="#000000" stroke="none" stroke-width="0"/>
-<text x="230.50" y="56.00" font-family="Cambria Math" font-size="12pt" font-style="italic">r</text>
-<line x1="282.00" y1="60.00" x2="359.00" y2="60.00" stroke="#000000" stroke-width="0.8"/>
-<polygon points="277.00,60.00 281.61,58.05 281.61,61.95" fill="#000000" stroke="none" stroke-width="0"/>
-<polygon points="364.00,60.00 359.39,61.95 359.39,58.05" fill="#000000" stroke="none" stroke-width="0"/>
-<text x="317.50" y="56.00" font-family="Cambria Math" font-size="12pt" font-style="italic">r</text>
-<line x1="190.00" y1="36.00" x2="364.00" y2="36.00" stroke="#000000" stroke-width="2.16"/>
-<circle cx="190.00" cy="36.00" r="6.48" fill="#FFFFFF" stroke="#000000" stroke-width="1.728"/>
-<circle cx="364.00" cy="36.00" r="6.48" fill="#FFFFFF" stroke="#000000" stroke-width="1.728"/>
-<text x="4.00" y="64.00" font-family="Cambria Math" font-size="12pt">|x−a|&lt;r</text>
-<text x="110.00" y="116.00" font-family="TH Sarabun New" font-size="14pt">ระยะจาก a น้อยกว่า r: อยู่ระหว่างสองจุด</text>
-<line x1="117.20" y1="188.00" x2="436.80" y2="188.00" stroke="#000000" stroke-width="1.296"/>
-<polygon points="110.00,188.00 120.80,182.24 120.80,193.76" fill="#000000" stroke="none" stroke-width="0"/>
-<polygon points="444.00,188.00 433.20,182.24 433.20,193.76" fill="#000000" stroke="none" stroke-width="0"/>
-<line x1="190.00" y1="180.08" x2="190.00" y2="195.92" stroke="#000000" stroke-width="1.296"/>
-<text x="179.92" y="212.00" font-family="Cambria" font-size="12pt" font-style="italic">a−r</text>
-<line x1="277.00" y1="180.08" x2="277.00" y2="195.92" stroke="#000000" stroke-width="1.296"/>
-<text x="273.64" y="212.00" font-family="Cambria" font-size="12pt" font-style="italic">a</text>
-<line x1="364.00" y1="180.08" x2="364.00" y2="195.92" stroke="#000000" stroke-width="1.296"/>
-<text x="353.92" y="212.00" font-family="Cambria" font-size="12pt" font-style="italic">a+r</text>
-<line x1="195.00" y1="176.00" x2="272.00" y2="176.00" stroke="#000000" stroke-width="0.8"/>
-<polygon points="190.00,176.00 194.61,174.05 194.61,177.95" fill="#000000" stroke="none" stroke-width="0"/>
-<polygon points="277.00,176.00 272.39,177.95 272.39,174.05" fill="#000000" stroke="none" stroke-width="0"/>
-<text x="230.50" y="172.00" font-family="Cambria Math" font-size="12pt" font-style="italic">r</text>
-<line x1="282.00" y1="176.00" x2="359.00" y2="176.00" stroke="#000000" stroke-width="0.8"/>
-<polygon points="277.00,176.00 281.61,174.05 281.61,177.95" fill="#000000" stroke="none" stroke-width="0"/>
-<polygon points="364.00,176.00 359.39,177.95 359.39,174.05" fill="#000000" stroke="none" stroke-width="0"/>
-<text x="317.50" y="172.00" font-family="Cambria Math" font-size="12pt" font-style="italic">r</text>
-<line x1="122.96" y1="152.00" x2="190.00" y2="152.00" stroke="#000000" stroke-width="2.16"/>
-<polygon points="110.00,152.00 122.96,145.52 122.96,158.48" fill="#000000" stroke="none" stroke-width="0"/>
-<circle cx="190.00" cy="152.00" r="6.48" fill="#FFFFFF" stroke="#000000" stroke-width="1.728"/>
-<line x1="364.00" y1="152.00" x2="431.04" y2="152.00" stroke="#000000" stroke-width="2.16"/>
-<circle cx="364.00" cy="152.00" r="6.48" fill="#FFFFFF" stroke="#000000" stroke-width="1.728"/>
-<polygon points="444.00,152.00 431.04,145.52 431.04,158.48" fill="#000000" stroke="none" stroke-width="0"/>
-<text x="4.00" y="180.00" font-family="Cambria Math" font-size="12pt">|x−a|&gt;r</text>
-<text x="110.00" y="232.00" font-family="TH Sarabun New" font-size="14pt">ระยะจาก a มากกว่า r: อยู่ด้านนอกสองจุด</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 226" width="640" height="226">
+  <style>
+    .hdr { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 16px; font-weight: 700; fill: #0C447C; }
+    .ct { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 15px; font-weight: 700; fill: #0F172A; }
+    .sub { font-family: "Sarabun", "TH Sarabun New", sans-serif; font-size: 13.5px; fill: #334155; }
+    .math { font-family: "Cambria Math", serif; font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+    .card { fill: #FFFFFF; stroke-width: 1.8; rx: 12; }
+    .axis { stroke: #64748B; stroke-width: 1.6; }
+  </style>
+
+  <text x="320" y="22" text-anchor="middle" class="hdr">มอง |x − a| เป็น “ระยะห่างจากจุด a” (เมื่อ r &gt; 0)</text>
+
+  <!-- Left: |x - a| < r (Inside) -->
+  <rect x="14" y="36" width="298" height="176" class="card" stroke="#2563EB"/>
+  <text x="163" y="62" text-anchor="middle" class="math" fill="#1D4ED8">|x − a| &lt; r  ⇔  a − r &lt; x &lt; a + r</text>
+  <text x="163" y="84" text-anchor="middle" class="ct" fill="#1E40AF">น้อยกว่า r → อยู่ “ด้านใน” ระหว่างสองจุด</text>
+  <line x1="34" y1="138" x2="292" y2="138" class="axis"/>
+  <line x1="90" y1="138" x2="236" y2="138" stroke="#2563EB" stroke-width="5"/>
+  <circle cx="90" cy="138" r="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.4"/>
+  <circle cx="236" cy="138" r="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.4"/>
+  <line x1="163" y1="130" x2="163" y2="146" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="126" y="122" text-anchor="middle" class="sub" fill="#1D4ED8">← r →</text>
+  <text x="200" y="122" text-anchor="middle" class="sub" fill="#1D4ED8">← r →</text>
+  <text x="90" y="164" text-anchor="middle" class="math">a − r</text>
+  <text x="163" y="164" text-anchor="middle" class="math">a</text>
+  <text x="236" y="164" text-anchor="middle" class="math">a + r</text>
+  <text x="163" y="196" text-anchor="middle" class="sub">(ถ้าเป็น ≤ ให้เปลี่ยนเป็นจุดทึบ)</text>
+
+  <!-- Right: |x - a| > r (Outside) -->
+  <rect x="328" y="36" width="298" height="176" class="card" stroke="#DC2626"/>
+  <text x="477" y="62" text-anchor="middle" class="math" fill="#B91C1C">|x − a| &gt; r  ⇔  x &lt; a − r หรือ x &gt; a + r</text>
+  <text x="477" y="84" text-anchor="middle" class="ct" fill="#991B1B">มากกว่า r → แยกออก “ด้านนอก” สองฝั่ง</text>
+  <line x1="348" y1="138" x2="606" y2="138" class="axis"/>
+  <line x1="352" y1="138" x2="412" y2="138" stroke="#DC2626" stroke-width="5"/>
+  <polygon points="346,138 356,133 356,143" fill="#DC2626"/>
+  <line x1="542" y1="138" x2="602" y2="138" stroke="#DC2626" stroke-width="5"/>
+  <polygon points="608,138 598,133 598,143" fill="#DC2626"/>
+  <circle cx="412" cy="138" r="6" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.4"/>
+  <circle cx="542" cy="138" r="6" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.4"/>
+  <line x1="477" y1="130" x2="477" y2="146" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="412" y="164" text-anchor="middle" class="math">a − r</text>
+  <text x="477" y="164" text-anchor="middle" class="math">a</text>
+  <text x="542" y="164" text-anchor="middle" class="math">a + r</text>
+  <text x="477" y="196" text-anchor="middle" class="sub">(ถ้าเป็น ≥ ให้เปลี่ยนเป็นจุดทึบ)</text>
 </svg>
